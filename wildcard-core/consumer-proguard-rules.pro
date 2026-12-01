@@ -1,0 +1,4 @@
+-keep class com.hordeslop.wildcards.core.** { *; }
+-keep class com.hordeslop.wildcards.android.** { *; }
+-keep class com.hordeslop.wildcards.jvmcommon.** { *; }
+-dontwarn com.charleskorn.kaml.**
